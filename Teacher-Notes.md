@@ -39,5 +39,6 @@ Run --> empty table view
 
 
 Now it loads, but messages TVC is empty
-* pass messages forward in "prepareForSegue"
+* pass recipient forward in "prepareForSegue"
 * changes messages TVC file to display an array of messages from the recipient.messages set
+* show sorting of the messages set
